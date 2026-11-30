@@ -1,0 +1,29 @@
+{
+ "name": "Peptide Tracker",
+ "short_name": "Tracker",
+ "description": "Dose tracker for the Peptide Library",
+ "lang": "en",
+ "start_url": "tracker-en.html",
+ "scope": "./tracker",
+ "display": "standalone",
+ "background_color": "#e8ece9",
+ "theme_color": "#e8ece9",
+ "icons": [
+  {
+   "src": "tracker-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "tracker-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "tracker-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
